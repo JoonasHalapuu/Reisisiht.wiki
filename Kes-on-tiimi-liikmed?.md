@@ -2,5 +2,5 @@
 
 ### _- Kes on tiimi liikmed?_
 
-Tiimi liimed on Henri Suokas, Joonas Halapuu, ning Rait Tooming.
+Tiimi liimed on Henri Suokas, Joonas Halapuu ning Rait Tooming.
 
