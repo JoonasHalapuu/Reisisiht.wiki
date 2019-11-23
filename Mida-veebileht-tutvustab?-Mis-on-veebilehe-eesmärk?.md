@@ -4,5 +4,7 @@
 
 Veebilehe eesmärk on tutvustada nii populaarseid kui ka odavaid reisisihtkohti. 
 
-Lehel on loetelu viie populaarse ning ka viie odava reisisihtkohaga. Igat reisisihtkohta iseloomustatakse nii piltide kui ka  videote kaudu. Reisisihi veebileht toob iga sihtkoha kohta samas ka välja palju erinevat vajaminevat informatsiooni. Näiteks on toodud välja lingid nende hotellide lehtedele, mida vastavas sihtkohas leida võib. Samuti on antud lingid reisipiletite ostmiseks sihtkohta.
+Lehel on loetelu nii viie populaarse kui ka viie odava reisisihtkohaga. Populaarne ei eelda siiski alati odavat! Igat reisisihtkohta iseloomustatakse nii piltide kui ka  videote kaudu. Reisisihi veebileht toob iga sihtkoha kohta samas ka välja palju erinevat informatsiooni, mida võib vaja minna kellegil, kes oleks huvitatud reisist mõnda nendest sihtkohtadest. 
+
+Näiteks on toodud välja lingid nende hotellide lehtedele, mida selles sihtkohas leida võib. Samuti on antud lingid reisipiletite ostmiseks vastavasse sihtkohta.
 
