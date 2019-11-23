@@ -1,6 +1,8 @@
 # Reisisihi veebilehe projekti wiki
 
-### Siit saab infot järgnevate teemade kohta kohta:
+### Tere tulemast reisisihi veebilehe projekti wikisse! 
+
+Siit saab infot järgnevate teemade kohta:
 
 _- Mida veebileht tutvustab? Mis on veebilehe eesmärk?_
 
