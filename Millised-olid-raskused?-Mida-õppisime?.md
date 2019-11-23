@@ -4,9 +4,6 @@
 
 ### _- Millised raskused esinesid? Mida õppisime?_
 
-
-
-
 _Raskused_
 
 Nagu igas korralikus IT-arendusprojektis, esines kindlasti projekti vältel mitmeid raskusi, millest tuli üle saada, et projekt võiduka lõpuni viia.
