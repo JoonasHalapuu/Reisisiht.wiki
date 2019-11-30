@@ -2,7 +2,7 @@
 ***
 # Reisisihi veebilehe projekti wiki
 
-### _- Millised raskused esinesid? Mida õppisime?_
+## ### _- Millised raskused esinesid? Mida õppisime?_
 
 ### _Raskused_
 
@@ -14,7 +14,7 @@ Muidugi on ka üldiselt raske keskenduda sellisele võrdlemisi suurele ülesande
 
 Kuid lõpuks õnnetus ikkagi asi kätte võtta ja ära teha, isegi kui alguses ei saanud asja just kõige kergemini vedama.   
 
-_Mida õppisime_
+### _Mida õppisime_
 
 Nagu näha, esines tõesti raskusi, seda ei saa salata. Kuid samuti õppisime kõik sellest kogemusest ka kindlasti palju.
 
