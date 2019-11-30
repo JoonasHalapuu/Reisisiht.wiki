@@ -2,7 +2,7 @@
 ***
 # Reisisihi veebilehe projekti wiki
 
-## ### _- Millised raskused esinesid? Mida õppisime?_
+## _- Millised raskused esinesid? Mida õppisime?_
 
 ### _Raskused_
 
