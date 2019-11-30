@@ -1,6 +1,6 @@
 # Reisisihi veebilehe projekti wiki
 
-### _- Mida veebileht tutvustab? Mis on veebilehe eesmärk?_
+## _- Mida veebileht tutvustab? Mis on veebilehe eesmärk?_
 
 Veebilehe eesmärk on tutvustada nii populaarseid kui ka odavaid reisisihtkohti. 
 
