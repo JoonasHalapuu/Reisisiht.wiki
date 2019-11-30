@@ -8,7 +8,7 @@ Henri Suokas - veebilehe CSS
 
 Joonas Halapuu - veebilehe HMTL
 
-Rait Tooming - veebilehe sisu ja wiki
+Rait Tooming - JS ja wiki
 
-HTML, CSS, JS ja projekti wiki
+
 
