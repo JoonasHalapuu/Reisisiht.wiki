@@ -1,8 +1,8 @@
 # Reisisihi veebilehe projekti wiki
 
-### Tere tulemast reisisihi veebilehe projekti wikisse! 
+## Tere tulemast reisisihi veebilehe projekti wikisse! 
 
-Siit saab infot kõigi järgnevate teemade kohta:
+### Siit saab infot kõigi järgnevate teemade kohta:
 
 * [Kes on tiimi liikmed?](https://github.com/JoonasHalapuu/Reisisiht/wiki/Kes-on-tiimi-liikmed%3F)
 
